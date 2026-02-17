@@ -1,4 +1,4 @@
-# NestJS Auth Practice Project
+# NestJS Auth Project
 
 A simple and clean authentication system built with **NestJS**, **TypeORM**, and **JWT**.  
 This project includes user registration, login, role-based access, password change, and device tracking.
